@@ -1,8 +1,116 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" role="img"><title>Vehicle tracking</title>
-<defs><linearGradient id="night" x2=".6" y2="1"><stop stop-color="#14173b"/><stop offset="1" stop-color="#412454"/></linearGradient><clipPath id="edge"><rect width="96" height="96" rx="21"/></clipPath></defs>
-<g clip-path="url(#edge)"><rect width="96" height="96" fill="url(#night)"/><g fill="#6cd2cc"><circle cx="11" cy="46" r="1.5"/><circle cx="39" cy="13" r="1.6"/><circle cx="85" cy="55" r="1.3"/><circle cx="70" cy="84" r="1.4"/></g>
-<g fill="none" stroke="#ffebbd" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.2"><path d="M16 33V18h16m32 0h16v15m0 30v15H64m-32 0H16V63" stroke="#83e1dc" stroke-width="4"/>
-<path d="M25 47l6-14q2-3 5-3h24q4 0 5 4l6 13 4 3v15H21V50Z" fill="#306375" stroke="#b3eadc"/>
-<path fill="#261f48" stroke="#b3eadc" d="M26 47h44l-6-14a5 5 0 00-5-3H37a5 5 0 00-5 3Z"/>
-<path d="M27 56h7m28 0h7" stroke="#ffbb77" stroke-width="4"/>
-<path d="M29 65v3M67 65v3" stroke="#b3eadc" stroke-width="5"/><path d="M43 59h10" stroke="#b3eadc"/></g></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 404" width="760" height="404" role="img" aria-labelledby="title desc">
+<title id="title">Vehicle Speed Tracker · Computer vision</title>
+<desc id="desc">Estimate speed from motion between frames. Python  /  YOLO  /  OpenCV</desc>
+<defs>
+<clipPath id="tile"><rect width="760" height="404" rx="32"/></clipPath>
+<clipPath id="art"><rect width="760" height="219"/></clipPath>
+<radialGradient id="sky" cx=".53" cy=".98" r=".77"><stop stop-color="#285aa2"/><stop offset="1" stop-color="#151735"/></radialGradient>
+<radialGradient id="light"><stop stop-color="#83d6ff" stop-opacity=".55"/><stop offset="1" stop-color="#83d6ff" stop-opacity="0"/></radialGradient>
+<linearGradient id="metal" x2=".23" y2="1"><stop stop-color="#fffce9"/><stop offset="1" stop-color="#83d6ff"/></linearGradient>
+<linearGradient id="bottom" x2="1" y2=".23"><stop stop-color="#1c1e43"/><stop offset="1" stop-color="#12152f"/></linearGradient>
+</defs>
+<style>
+@keyframes pulse {0%,100%{opacity:.4}50%{opacity:1}}
+@keyframes drift {0%,100%{transform:translateY(4px)}50%{transform:translateY(-6px)}}
+@keyframes scan {0%,100%{transform:translateY(-43px)}50%{transform:translateY(47px)}}
+@keyframes progress {to{stroke-dashoffset:-72}}
+@keyframes back {to{stroke-dashoffset:72}}
+@media (prefers-reduced-motion:no-preference){
+  .pulse {animation:pulse 3.6s ease-in-out infinite}
+  .flow {animation:progress 3s linear infinite}
+  .reverse {animation:back 2.7s linear infinite}
+  .float {animation:drift 4.8s ease-in-out infinite}
+  .scan {animation:scan 4.7s ease-in-out infinite}
+}
+</style>
+<g class="" clip-path="url(#tile)">
+<rect x="0" y="0" width="760" height="404" fill="url(#bottom)" rx="0" />
+<rect x="0" y="0" width="760" height="219" fill="url(#sky)" rx="0" />
+<text font-family="Arial, Liberation Sans, sans-serif" x="34" y="281" font-size="49" fill="#fff7e9" font-weight="700" letter-spacing="-1.4">Vehicle Speed Tracker</text>
+<text font-family="Arial, Liberation Sans, sans-serif" x="35" y="328" font-size="28" fill="#dce0f7" font-weight="400" letter-spacing="0">Estimate speed from motion between frames.</text>
+<text font-family="Consolas, Liberation Mono, monospace" x="35" y="374" font-size="23" fill="#83d6ff" font-weight="700" letter-spacing="0.1">Python  /  YOLO  /  OpenCV</text>
+<g class="" clip-path="url(#art)">
+<circle cx="390" cy="147" r="153" fill="url(#light)" />
+<circle cx="289" cy="10" r="1.5" fill="#f1f5ff" opacity="0.32"/>
+<circle cx="635" cy="193" r="1" fill="#f1f5ff" opacity="0.57"/>
+<circle cx="306" cy="70" r="1.5" fill="#f1f5ff" opacity="0.75"/>
+<circle cx="287" cy="53" r="1" fill="#f1f5ff" opacity="0.75"/>
+<circle cx="82" cy="179" r="1" fill="#f1f5ff" opacity="0.32"/>
+<circle cx="397" cy="63" r="1.5" fill="#f1f5ff" opacity="0.32"/>
+<circle cx="47" cy="194" r="1.5" fill="#f1f5ff" opacity="0.75"/>
+<circle cx="499" cy="44" r="1" fill="#f1f5ff" opacity="0.75"/>
+<circle cx="295" cy="165" r="2" fill="#f1f5ff" opacity="0.57"/>
+<circle cx="294" cy="68" r="1" fill="#f1f5ff" opacity="0.32"/>
+<circle cx="661" cy="142" r="1" fill="#f1f5ff" opacity="0.57"/>
+<circle cx="114" cy="192" r="2" fill="#f1f5ff" opacity="0.75"/>
+<circle cx="624" cy="156" r="2" fill="#f1f5ff" opacity="0.32"/>
+<circle cx="10" cy="70" r="1" fill="#f1f5ff" opacity="0.57"/>
+<circle cx="34" cy="187" r="2" fill="#f1f5ff" opacity="0.32"/>
+<circle cx="538" cy="35" r="1" fill="#f1f5ff" opacity="0.75"/>
+<circle cx="655" cy="30" r="2" fill="#f1f5ff" opacity="0.57"/>
+<circle cx="318" cy="189" r="1" fill="#f1f5ff" opacity="0.32"/>
+<circle cx="127" cy="70" r="2" fill="#f1f5ff" opacity="0.75"/>
+<circle cx="230" cy="196" r="2" fill="#f1f5ff" opacity="0.57"/>
+<circle cx="272" cy="98" r="1.5" fill="#f1f5ff" opacity="0.57"/>
+<circle cx="606" cy="133" r="1" fill="#f1f5ff" opacity="0.32"/>
+<circle cx="347" cy="189" r="1" fill="#f1f5ff" opacity="0.32"/>
+<circle cx="122" cy="121" r="2" fill="#f1f5ff" opacity="0.75"/>
+<circle cx="416" cy="145" r="1.5" fill="#f1f5ff" opacity="0.75"/>
+<circle cx="164" cy="72" r="2" fill="#f1f5ff" opacity="0.57"/>
+<circle cx="291" cy="33" r="2" fill="#f1f5ff" opacity="0.75"/>
+<circle cx="227" cy="192" r="2" fill="#f1f5ff" opacity="0.57"/>
+<circle cx="299" cy="146" r="2" fill="#f1f5ff" opacity="0.57"/>
+<path d="M696 55l28-28M701 27h23v23" fill="none" stroke="#83d6ff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 143H760" fill="none" stroke="#7aaaff" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".37"/>
+<path d="M0 161H760" fill="none" stroke="#7aaaff" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".37"/>
+<path d="M0 179H760" fill="none" stroke="#7aaaff" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".37"/>
+<path d="M0 197H760" fill="none" stroke="#7aaaff" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".37"/>
+<path d="M0 215H760" fill="none" stroke="#7aaaff" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".37"/>
+<path d="M172 143L-460 220" fill="none" stroke="#87b9ef" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".36"/>
+<path d="M198 143L-355 220" fill="none" stroke="#87b9ef" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".36"/>
+<path d="M224 143L-250 220" fill="none" stroke="#87b9ef" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".36"/>
+<path d="M250 143L-145 220" fill="none" stroke="#87b9ef" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".36"/>
+<path d="M276 143L-40 220" fill="none" stroke="#87b9ef" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".36"/>
+<path d="M302 143L65 220" fill="none" stroke="#87b9ef" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".36"/>
+<path d="M328 143L170 220" fill="none" stroke="#87b9ef" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".36"/>
+<path d="M354 143L275 220" fill="none" stroke="#87b9ef" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".36"/>
+<path d="M380 143L380 220" fill="none" stroke="#87b9ef" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".36"/>
+<path d="M406 143L485 220" fill="none" stroke="#87b9ef" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".36"/>
+<path d="M432 143L590 220" fill="none" stroke="#87b9ef" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".36"/>
+<path d="M458 143L695 220" fill="none" stroke="#87b9ef" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".36"/>
+<path d="M484 143L800 220" fill="none" stroke="#87b9ef" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".36"/>
+<path d="M510 143L905 220" fill="none" stroke="#87b9ef" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".36"/>
+<path d="M536 143L1010 220" fill="none" stroke="#87b9ef" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".36"/>
+<path d="M562 143L1115 220" fill="none" stroke="#87b9ef" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".36"/>
+<path d="M588 143L1220 220" fill="none" stroke="#87b9ef" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".36"/>
+<path d="M93 93h120" fill="none" stroke="#83d6ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="25 47" class="flow"/>
+<path d="M65 107h132" fill="none" stroke="#83d6ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="25 47" class="flow"/>
+<path d="M37 121h144" fill="none" stroke="#83d6ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="25 47" class="flow"/>
+<path d="M9 135h156" fill="none" stroke="#83d6ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="25 47" class="flow"/>
+<path d="M-19 149h168" fill="none" stroke="#83d6ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="25 47" class="flow"/>
+<circle cx="287" cy="164" r="30" fill="#10142f" />
+<circle cx="287" cy="164" r="18" fill="#8495c5" />
+<circle cx="287" cy="164" r="12" fill="#2a325b" />
+<circle cx="287" cy="164" r="5" fill="#83d6ff" />
+<circle cx="449" cy="164" r="30" fill="#10142f" />
+<circle cx="449" cy="164" r="18" fill="#8495c5" />
+<circle cx="449" cy="164" r="12" fill="#2a325b" />
+<circle cx="449" cy="164" r="5" fill="#83d6ff" />
+<path d="M236 160V125l13-11 19-4 31-36h110l46 35 55 12 8 28-8 12h-29c-6-42-61-42-65 0H321c-7-43-62-43-66 0Z" fill="url(#metal)" />
+<path d="M286 110l19-29h46v29ZM361 81h44l38 29h-82Z" fill="#1c2746" />
+<path d="M488 122l23 4 3 11h-23Z" fill="#fff7ba" />
+<rect x="235" y="125" width="20" height="9" fill="#ff836e" rx="2" />
+<path d="M214 86V53H250M500 53H539V86M539 165V197H500M250 197H214V165" fill="none" stroke="#83d6ff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<g class="scan" >
+<path d="M221 123H531" fill="none" stroke="#93fef3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="221" y="123" width="310" height="9" fill="#7af5f3" rx="0" opacity=".17"/>
+</g>
+<path d="M566 157a57 57 0 0 1 114 0" fill="none" stroke="#83d6ff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 8"/>
+<path d="M623 156l31-33" fill="none" stroke="#ffc999" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="623" cy="156" r="6" fill="#fffcde" />
+<text font-family="Consolas, Liberation Mono, monospace" x="33" y="45" font-size="20" fill="#83d6ff" font-weight="700" letter-spacing="1.5">COMPUTER VISION</text>
+</g>
+<path d="M1 219H759" fill="none" stroke="#83d6ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity=".38"/>
+<rect x="1" y="1" width="758" height="402" fill="none" rx="32" stroke="#a2b4ff" stroke-opacity=".17" stroke-width="2"/>
+</g>
+</svg>

@@ -1,10 +1,43 @@
-<img src="./assets/horizon.svg" width="100%" alt="Utkarsh Bhosale · AI and Data Science · Full-stack development" />
+<img src="./assets/horizon.svg" width="100%" alt="Utkarsh Bhosale · AI and Data Science · Computer vision · Full-stack development" />
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/utkarsh-bhosale-330a4123a/"><strong>LinkedIn ↗</strong></a> &nbsp; · &nbsp; <a href="#tech-stack">Tech stack</a> &nbsp; · &nbsp; <a href="#github-stats">GitHub stats</a> &nbsp; · &nbsp; <a href="#selected-projects">Projects</a> &nbsp; · &nbsp; <a href="#research">Research</a>
+  <a href="#selected-projects"><strong>Projects</strong></a> &nbsp; ✦ &nbsp; <a href="#tech-stack"><strong>Tech stack</strong></a> &nbsp; ✦ &nbsp; <a href="#github-stats"><strong>Stats &amp; streak</strong></a> &nbsp; ✦ &nbsp; <a href="https://www.linkedin.com/in/utkarsh-bhosale-330a4123a/"><strong>LinkedIn ↗</strong></a>
 </p>
 
-I’m **Utkarsh**, an AI & Data Science student at **Sanjivani University, Kopargaon**. I build computer vision tools in Python and web apps in JavaScript and TypeScript.
+I’m **Utkarsh Bhosale**, an AI & Data Science student at **Sanjivani University, Kopargaon**. I build computer vision tools in Python and web apps in TypeScript.
+
+Right now, my team is designing [MedHive AI](https://github.com/Utkarshwb/MedHive-AI) to answer a question about federated learning. **Can a shared model improve on average while getting worse at one hospital?**
+
+## Selected projects
+
+<p align="center">
+  <a href="https://github.com/Utkarshwb/MedHive-AI"><img width="377" src="./assets/medhive.svg" alt="MedHive AI · A proposal to compare shared and local medical image classifiers across simulated hospitals." /></a>
+  <a href="https://github.com/Utkarshwb/TripCarry"><img width="377" src="./assets/route.svg" alt="TripCarry · A React prototype that matches parcel requests to travellers by route and capacity." /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Utkarshwb/Qual-230463"><img width="377" src="./assets/vision.svg" alt="Vehicle Speed Tracker · Estimate vehicle speed from video using YOLO, Python and OpenCV." /></a>
+  <a href="https://github.com/Utkarshwb/ai-powered-survey-app"><img width="377" src="./assets/survey.svg" alt="AI Survey Builder · Generate questions and follow-ups with Next.js, Gemini and Supabase." /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Utkarshwb/AttendifyMe_GUI"><img width="377" src="./assets/attend.svg" alt="AttendifyMe · Match a face to an active lecture using Python and OpenCV." /></a>
+  <a href="https://github.com/Utkarshwb/textshare"><img width="377" src="./assets/paper.svg" alt="TextShare · Share snippets with a three-hour expiry using Node.js, Express and PostgreSQL." /></a>
+</p>
+
+<details>
+<summary><strong>Explore the code behind the projects</strong></summary>
+
+| Project | A detail worth opening |
+|---|---|
+| [MedHive AI](https://github.com/Utkarshwb/MedHive-AI) | [Experiment design](https://github.com/Utkarshwb/MedHive-AI#evaluation-plan) for measuring gains and losses at each hospital. Research proposal. |
+| [TripCarry](https://github.com/Utkarshwb/TripCarry) | [Rank potential trips](https://github.com/Utkarshwb/TripCarry/blob/main/src/utils.js#L23-L48) by matching pickup, drop-off and carrying capacity. |
+| [Vehicle Speed Tracker](https://github.com/Utkarshwb/Qual-230463) | [Convert pixel movement into km/h](https://github.com/Utkarshwb/Qual-230463/blob/main/speedtracker.py#L20-L42) using frame rate and a calibration factor. |
+| [AI Survey Builder](https://github.com/Utkarshwb/ai-powered-survey-app) | [Handle timeouts and retries](https://github.com/Utkarshwb/ai-powered-survey-app/blob/main/lib/gemini.ts#L54) when Gemini takes too long to respond. |
+| [AttendifyMe](https://github.com/Utkarshwb/AttendifyMe_GUI) | [Check the timetable](https://github.com/Utkarshwb/AttendifyMe_GUI/blob/main/attendifyme.py#L206-L212) before a face match can count as attendance. |
+| [TextShare](https://github.com/Utkarshwb/textshare) | [Set the expiry in PostgreSQL](https://github.com/Utkarshwb/textshare/blob/main/backend/routes/paste.js#L36) when a snippet is created. |
+
+</details>
 
 ## Tech stack
 
@@ -20,41 +53,6 @@ I’m **Utkarsh**, an AI & Data Science student at **Sanjivani University, Kopar
   <a href="https://github.com/Utkarshwb"><img width="380" src="https://streak-stats.demolab.com/?user=Utkarshwb&amp;hide_border=true&amp;background=131735&amp;ring=FF997B&amp;fire=FFBE84&amp;currStreakNum=FFF5DF&amp;currStreakLabel=FFBE84&amp;sideNums=FFF5DF&amp;sideLabels=FFCFA3&amp;dates=C5C8E5&amp;stroke=37345E&amp;border_radius=14&amp;date_format=d%2Fm%5B%2Fy%5D" alt="Total contributions, current streak and longest contribution streak" /></a>
 </p>
 
-## Selected projects
-
-<table>
-<tr>
-<td align="center" width="84"><img src="./assets/route.svg" alt="" width="54" /></td>
-<td><strong><a href="https://github.com/Utkarshwb/TripCarry">TripCarry</a></strong> &nbsp; · &nbsp; React, JavaScript<br/>
-A parcel delivery prototype that <a href="https://github.com/Utkarshwb/TripCarry/blob/main/src/utils.js#L23-L48">ranks trips by route and capacity</a>. Open two tabs to follow the same parcel as the sender and the traveller.</td>
-</tr>
-<tr>
-<td align="center" width="84"><img src="./assets/survey.svg" alt="" width="54" /></td>
-<td><strong><a href="https://github.com/Utkarshwb/ai-powered-survey-app">AI Survey Builder</a></strong> &nbsp; · &nbsp; Next.js, TypeScript, Gemini, Supabase<br/>
-Turn a short prompt into survey questions and generate follow-ups from responses. The <a href="https://github.com/Utkarshwb/ai-powered-survey-app/blob/main/lib/gemini.ts#L54">Gemini client</a> includes caching, timeouts and retries.</td>
-</tr>
-<tr>
-<td align="center" width="84"><img src="./assets/vision.svg" alt="" width="54" /></td>
-<td><strong><a href="https://github.com/Utkarshwb/Qual-230463">Vehicle Speed Tracker</a></strong> &nbsp; · &nbsp; Python, OpenCV, YOLO, NumPy<br/>
-Track vehicles across video frames and <a href="https://github.com/Utkarshwb/Qual-230463/blob/main/speedtracker.py#L20-L42">estimate speed</a> from pixel displacement, camera calibration and frame rate.</td>
-</tr>
-<tr>
-<td align="center" width="84"><img src="./assets/paper.svg" alt="" width="54" /></td>
-<td><strong><a href="https://github.com/Utkarshwb/textshare">TextShare</a></strong> &nbsp; · &nbsp; Node.js, Express, PostgreSQL, Drizzle ORM<br/>
-Share a snippet under a short codename. The <a href="https://github.com/Utkarshwb/textshare/blob/main/backend/routes/paste.js#L36">database sets a three-hour expiry</a> when the paste is created.</td>
-</tr>
-</table>
-
-In [AttendifyMe](https://github.com/Utkarshwb/AttendifyMe_GUI), a face match alone can't mark someone present. The app [checks the timetable](https://github.com/Utkarshwb/AttendifyMe_GUI/blob/main/attendifyme.py#L206-L212) and skips the entry when no lecture is in progress.
-
-## Research
-
-**[MedHive AI](https://github.com/Utkarshwb/MedHive-AI) · Research proposal**
-
-Can a model trained across three hospitals improve on average while getting worse at one site? My team plans to test this on CAMELYON17 tissue images. We'll compare each hospital's own model with the shared model, then see whether fine-tuning the final layer locally can recover lost performance.
-
----
-
 <details>
 <summary><strong>Beyond code</strong></summary>
 
@@ -62,4 +60,4 @@ I won a gold medal in Vedic Mathematics and scored 98.80% in my SSC exams. I spe
 
 </details>
 
-Working on computer vision or applied AI? [Let's talk on LinkedIn ↗](https://www.linkedin.com/in/utkarsh-bhosale-330a4123a/).
+<a href="https://www.linkedin.com/in/utkarsh-bhosale-330a4123a/"><img width="100%" src="./assets/connect.svg" alt="Let’s talk on LinkedIn" /></a>

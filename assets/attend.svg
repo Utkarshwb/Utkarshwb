@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 404" width="760" height="404" role="img" aria-labelledby="title desc">
+<title id="title">AttendifyMe · Classroom tools</title>
+<desc id="desc">Match a face to the lecture in progress. Python  /  OpenCV  /  Google Sheets</desc>
+<defs>
+<clipPath id="tile"><rect width="760" height="404" rx="32"/></clipPath>
+<clipPath id="art"><rect width="760" height="219"/></clipPath>
+<radialGradient id="sky" cx=".53" cy=".98" r=".77"><stop stop-color="#873c73"/><stop offset="1" stop-color="#151735"/></radialGradient>
+<radialGradient id="light"><stop stop-color="#ff9eb0" stop-opacity=".55"/><stop offset="1" stop-color="#ff9eb0" stop-opacity="0"/></radialGradient>
+<linearGradient id="metal" x2=".23" y2="1"><stop stop-color="#fffce9"/><stop offset="1" stop-color="#ff9eb0"/></linearGradient>
+<linearGradient id="bottom" x2="1" y2=".23"><stop stop-color="#1c1e43"/><stop offset="1" stop-color="#12152f"/></linearGradient>
+</defs>
+<style>
+@keyframes pulse {0%,100%{opacity:.4}50%{opacity:1}}
+@keyframes drift {0%,100%{transform:translateY(4px)}50%{transform:translateY(-6px)}}
+@keyframes scan {0%,100%{transform:translateY(-43px)}50%{transform:translateY(47px)}}
+@keyframes progress {to{stroke-dashoffset:-72}}
+@keyframes back {to{stroke-dashoffset:72}}
+@media (prefers-reduced-motion:no-preference){
+  .pulse {animation:pulse 3.6s ease-in-out infinite}
+  .flow {animation:progress 3s linear infinite}
+  .reverse {animation:back 2.7s linear infinite}
+  .float {animation:drift 4.8s ease-in-out infinite}
+  .scan {animation:scan 4.7s ease-in-out infinite}
+}
+</style>
+<g class="" clip-path="url(#tile)">
+<rect x="0" y="0" width="760" height="404" fill="url(#bottom)" rx="0" />
+<rect x="0" y="0" width="760" height="219" fill="url(#sky)" rx="0" />
+<text font-family="Arial, Liberation Sans, sans-serif" x="34" y="281" font-size="49" fill="#fff7e9" font-weight="700" letter-spacing="-1.4">AttendifyMe</text>
+<text font-family="Arial, Liberation Sans, sans-serif" x="35" y="328" font-size="28" fill="#dce0f7" font-weight="400" letter-spacing="0">Match a face to the lecture in progress.</text>
+<text font-family="Consolas, Liberation Mono, monospace" x="35" y="374" font-size="23" fill="#ff9eb0" font-weight="700" letter-spacing="0.1">Python  /  OpenCV  /  Google Sheets</text>
+<g class="" clip-path="url(#art)">
+<circle cx="390" cy="147" r="153" fill="url(#light)" />
+<circle cx="156" cy="72" r="2" fill="#f1f5ff" opacity="0.32"/>
+<circle cx="317" cy="27" r="1" fill="#f1f5ff" opacity="0.57"/>
+<circle cx="137" cy="146" r="2" fill="#f1f5ff" opacity="0.32"/>
+<circle cx="110" cy="127" r="2" fill="#f1f5ff" opacity="0.32"/>
+<circle cx="409" cy="117" r="2" fill="#f1f5ff" opacity="0.57"/>
+<circle cx="178" cy="164" r="1" fill="#f1f5ff" opacity="0.75"/>
+<circle cx="334" cy="121" r="2" fill="#f1f5ff" opacity="0.32"/>
+<circle cx="22" cy="164" r="1.5" fill="#f1f5ff" opacity="0.57"/>
+<circle cx="426" cy="139" r="2" fill="#f1f5ff" opacity="0.57"/>
+<circle cx="584" cy="45" r="1" fill="#f1f5ff" opacity="0.32"/>
+<circle cx="112" cy="83" r="1.5" fill="#f1f5ff" opacity="0.32"/>
+<circle cx="157" cy="82" r="1.5" fill="#f1f5ff" opacity="0.57"/>
+<circle cx="582" cy="31" r="1" fill="#f1f5ff" opacity="0.57"/>
+<circle cx="177" cy="99" r="1.5" fill="#f1f5ff" opacity="0.57"/>
+<circle cx="411" cy="178" r="1" fill="#f1f5ff" opacity="0.32"/>
+<circle cx="134" cy="162" r="1.5" fill="#f1f5ff" opacity="0.32"/>
+<circle cx="441" cy="100" r="1.5" fill="#f1f5ff" opacity="0.32"/>
+<circle cx="364" cy="86" r="1" fill="#f1f5ff" opacity="0.32"/>
+<circle cx="460" cy="153" r="1" fill="#f1f5ff" opacity="0.75"/>
+<circle cx="611" cy="157" r="1.5" fill="#f1f5ff" opacity="0.32"/>
+<circle cx="726" cy="100" r="1" fill="#f1f5ff" opacity="0.57"/>
+<circle cx="712" cy="190" r="2" fill="#f1f5ff" opacity="0.57"/>
+<circle cx="690" cy="91" r="1.5" fill="#f1f5ff" opacity="0.57"/>
+<circle cx="589" cy="167" r="1" fill="#f1f5ff" opacity="0.75"/>
+<circle cx="731" cy="105" r="1" fill="#f1f5ff" opacity="0.75"/>
+<circle cx="137" cy="172" r="1.5" fill="#f1f5ff" opacity="0.57"/>
+<circle cx="511" cy="110" r="2" fill="#f1f5ff" opacity="0.32"/>
+<circle cx="629" cy="73" r="1" fill="#f1f5ff" opacity="0.75"/>
+<path d="M696 55l28-28M701 27h23v23" fill="none" stroke="#ff9eb0" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0V219" fill="none" stroke="#ffbedc" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".09"/>
+<path d="M36 0V219" fill="none" stroke="#ffbedc" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".09"/>
+<path d="M72 0V219" fill="none" stroke="#ffbedc" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".09"/>
+<path d="M108 0V219" fill="none" stroke="#ffbedc" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".09"/>
+<path d="M144 0V219" fill="none" stroke="#ffbedc" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".09"/>
+<path d="M180 0V219" fill="none" stroke="#ffbedc" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".09"/>
+<path d="M216 0V219" fill="none" stroke="#ffbedc" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".09"/>
+<path d="M252 0V219" fill="none" stroke="#ffbedc" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".09"/>
+<path d="M288 0V219" fill="none" stroke="#ffbedc" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".09"/>
+<path d="M324 0V219" fill="none" stroke="#ffbedc" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".09"/>
+<path d="M360 0V219" fill="none" stroke="#ffbedc" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".09"/>
+<path d="M396 0V219" fill="none" stroke="#ffbedc" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".09"/>
+<path d="M432 0V219" fill="none" stroke="#ffbedc" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".09"/>
+<path d="M468 0V219" fill="none" stroke="#ffbedc" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".09"/>
+<path d="M504 0V219" fill="none" stroke="#ffbedc" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".09"/>
+<path d="M540 0V219" fill="none" stroke="#ffbedc" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".09"/>
+<path d="M576 0V219" fill="none" stroke="#ffbedc" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".09"/>
+<path d="M612 0V219" fill="none" stroke="#ffbedc" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".09"/>
+<path d="M648 0V219" fill="none" stroke="#ffbedc" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".09"/>
+<path d="M684 0V219" fill="none" stroke="#ffbedc" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".09"/>
+<path d="M720 0V219" fill="none" stroke="#ffbedc" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".09"/>
+<path d="M756 0V219" fill="none" stroke="#ffbedc" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".09"/>
+<path d="M0 0H760" fill="none" stroke="#ffbedc" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".09"/>
+<path d="M0 36H760" fill="none" stroke="#ffbedc" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".09"/>
+<path d="M0 72H760" fill="none" stroke="#ffbedc" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".09"/>
+<path d="M0 108H760" fill="none" stroke="#ffbedc" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".09"/>
+<path d="M0 144H760" fill="none" stroke="#ffbedc" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".09"/>
+<path d="M0 180H760" fill="none" stroke="#ffbedc" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".09"/>
+<path d="M0 216H760" fill="none" stroke="#ffbedc" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".09"/>
+<rect x="257" y="37" width="244" height="166" fill="#251a41" rx="20" />
+<path d="M253 88V35H309M455 35H507V88M507 156V205H455M309 205H253V156" fill="none" stroke="#ff9eb0" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="380" cy="94" r="40" fill="url(#metal)" />
+<path d="M307 190Q309 143 365 143H395Q451 143 453 190Z" fill="url(#metal)" />
+<circle cx="345" cy="92" r="3.5" fill="#932f5b" />
+<circle cx="380" cy="71" r="3.5" fill="#932f5b" />
+<circle cx="414" cy="92" r="3.5" fill="#932f5b" />
+<circle cx="382" cy="122" r="3.5" fill="#932f5b" />
+<circle cx="361" cy="91" r="3.5" fill="#932f5b" />
+<circle cx="399" cy="91" r="3.5" fill="#932f5b" />
+<path d="M345 92L380 71L414 92L382 122L345 92H414M361 91l21 31 17-31" fill="none" stroke="#9f4b73" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<g class="float" >
+<rect x="541" y="89" width="99" height="84" fill="#f9edef" rx="11" />
+<rect x="541" y="89" width="99" height="20" fill="#f17291" rx="8" />
+<path d="M562 83v15M617 83v15" fill="none" stroke="#ffc2cb" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M571 138l12 12 25-27" fill="none" stroke="#a64169" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<circle cx="166" cy="136" r="43" fill="#391e49" stroke="#ff9eb0" stroke-width="5"/>
+<path d="M166 112v24l-14 12" fill="none" stroke="#fff6ed" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<g class="scan" >
+<path d="M270 123H490" fill="none" stroke="#fb807f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<text font-family="Consolas, Liberation Mono, monospace" x="33" y="45" font-size="20" fill="#ff9eb0" font-weight="700" letter-spacing="1.5">CLASSROOM TOOLS</text>
+</g>
+<path d="M1 219H759" fill="none" stroke="#ff9eb0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity=".38"/>
+<rect x="1" y="1" width="758" height="402" fill="none" rx="32" stroke="#a2b4ff" stroke-opacity=".17" stroke-width="2"/>
+</g>
+</svg>
