@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" role="img"><title>Vehicle tracking</title>
+<defs><linearGradient id="night" x2=".6" y2="1"><stop stop-color="#14173b"/><stop offset="1" stop-color="#412454"/></linearGradient><clipPath id="edge"><rect width="96" height="96" rx="21"/></clipPath></defs>
+<g clip-path="url(#edge)"><rect width="96" height="96" fill="url(#night)"/><g fill="#6cd2cc"><circle cx="11" cy="46" r="1.5"/><circle cx="39" cy="13" r="1.6"/><circle cx="85" cy="55" r="1.3"/><circle cx="70" cy="84" r="1.4"/></g>
+<g fill="none" stroke="#ffebbd" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.2"><path d="M16 33V18h16m32 0h16v15m0 30v15H64m-32 0H16V63" stroke="#83e1dc" stroke-width="4"/>
+<path d="M25 47l6-14q2-3 5-3h24q4 0 5 4l6 13 4 3v15H21V50Z" fill="#306375" stroke="#b3eadc"/>
+<path fill="#261f48" stroke="#b3eadc" d="M26 47h44l-6-14a5 5 0 00-5-3H37a5 5 0 00-5 3Z"/>
+<path d="M27 56h7m28 0h7" stroke="#ffbb77" stroke-width="4"/>
+<path d="M29 65v3M67 65v3" stroke="#b3eadc" stroke-width="5"/><path d="M43 59h10" stroke="#b3eadc"/></g></g></svg>

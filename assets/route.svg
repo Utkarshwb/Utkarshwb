@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" role="img"><title>Route matching</title>
+<defs><linearGradient id="night" x2=".6" y2="1"><stop stop-color="#14173b"/><stop offset="1" stop-color="#412454"/></linearGradient><clipPath id="edge"><rect width="96" height="96" rx="21"/></clipPath></defs>
+<g clip-path="url(#edge)"><rect width="96" height="96" fill="url(#night)"/><g fill="#f48b71"><circle cx="11" cy="46" r="1.5"/><circle cx="39" cy="13" r="1.6"/><circle cx="85" cy="55" r="1.3"/><circle cx="70" cy="84" r="1.4"/></g>
+<g fill="none" stroke="#ffebbd" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.2"><path fill="#743860" stroke="none" d="M0 67L23 44l28 24 19-17 27 17v28H0Z"/><path fill="#422859" stroke="none" d="M0 61l26 9L49 60l48 16v21H0z"/>
+<path d="M19 73h39c14 0 14-16 3-16H35c-16 0-15-17 0-17h4" stroke="#ff9c72" stroke-dasharray="4 7"/>
+<path d="M61 54C59 51 45 38 45 29a16 16 0 1132 0C77 38 63 51 61 54Z" fill="#ff976d" stroke="#ffe1a9"/>
+<circle cx="61" cy="29" r="6" fill="#271e4a"/><circle cx="19" cy="73" r="5" fill="#ffb073"/><path d="M17 22h8m-4-4v8" stroke-width="2"/></g></g></svg>
